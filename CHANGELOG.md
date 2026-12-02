@@ -5,6 +5,15 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.3] - 2026-12-01
+
+### Fixed
+
+- Security: pion/dtls v3.1.13 (CVE-2026-135388 CRITICAL, DTLS
+  denial-of-service) and golang.org/x/net v0.63.0 (CVE-2026-78661 HIGH,
+  html denial-of-service). The container image llmp2p v0.4.3-r1 packages
+  this release (the scan-blocking fixed).
+
 ## [0.4.2] - 2026-10-21
 
 ### Fixed
